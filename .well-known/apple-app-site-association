@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CKH2F72GQP.com.chaunceylockwood.GlassesToRobot"],
+        "components": [
+          { "/": "/glasses-to-robot" },
+          { "/": "/glasses-to-robot/*" }
+        ]
+      }
+    ]
+  }
+}
